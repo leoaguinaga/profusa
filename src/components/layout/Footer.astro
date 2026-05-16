@@ -1,0 +1,45 @@
+---
+const year = new Date().getFullYear();
+---
+
+<footer class="bg-deep-navy text-surface-bright">
+	<div class="container-page grid gap-10 py-section-gap-md md:grid-cols-[1.2fr_1fr] md:gap-16">
+		<div class="max-w-md">
+			<a href="/" class="font-headline text-2xl font-extrabold">PROFRUSA</a>
+			<p class="mt-5 text-sm leading-5 text-outline-variant">
+				Líderes regionales en la agroindustria del limón desde 1972. Calidad peruana con impacto global.
+			</p>
+			<div class="mt-6 flex gap-3">
+				<a class="grid h-10 w-10 place-items-center rounded-lg bg-white/10 text-outline-variant transition hover:bg-construction-gold hover:text-deep-navy" href="mailto:ventas@profrusa.com.pe" aria-label="Correo">
+					<span class="material-symbols-outlined text-xl">mail</span>
+				</a>
+				<a class="grid h-10 w-10 place-items-center rounded-lg bg-white/10 text-outline-variant transition hover:bg-construction-gold hover:text-deep-navy" href="/contacto" aria-label="Ubicación">
+					<span class="material-symbols-outlined text-xl">location_on</span>
+				</a>
+			</div>
+		</div>
+		<div class="grid grid-cols-2 gap-8">
+			<div>
+				<h2 class="text-sm font-bold uppercase leading-4 tracking-wider">Empresa</h2>
+				<ul class="mt-5 space-y-3 text-sm text-outline-variant">
+					<li><a class="transition hover:text-surface-bright" href="/">Sostenibilidad</a></li>
+					<li><a class="transition hover:text-surface-bright" href="/galeria">Certificaciones</a></li>
+					<li><a class="transition hover:text-surface-bright" href="/productos">Productos</a></li>
+				</ul>
+			</div>
+			<div>
+				<h2 class="text-sm font-bold uppercase leading-4 tracking-wider">Ubicaciones</h2>
+				<ul class="mt-5 space-y-3 text-sm text-outline-variant">
+					<li><a class="transition hover:text-surface-bright" href="/contacto">Olmos</a></li>
+					<li><a class="transition hover:text-surface-bright" href="/contacto">Chiclayo</a></li>
+					<li><a class="transition hover:text-surface-bright" href="/contacto">Ventas</a></li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="border-t border-white/10">
+		<div class="container-page py-6 text-sm text-outline-variant">
+			© {year} Procesadora Frutícola S.A. (PROFRUSA). Lambayeque, Perú.
+		</div>
+	</div>
+</footer>

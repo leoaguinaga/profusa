@@ -1,0 +1,34 @@
+---
+const points = [
+	["verified_user", "Certificaciones Globales", "Cumplimos con normas HACCP, FSSC 22000 y estándares orgánicos específicos."],
+	["biotech", "Laboratorio Propio", "Análisis físico-químicos y microbiológicos en cada lote de producción."],
+	["public", "Presencia Internacional", "Suministramos a industrias químicas y alimenticias del mundo."],
+];
+---
+
+<section class="container-page overflow-hidden py-section-gap-lg">
+	<div class="grid items-center gap-12 md:grid-cols-2">
+		<div>
+			<h2 class="section-title">Calidad que Traspasa Fronteras</h2>
+			<p class="body-copy mt-6">Nuestros procesos están certificados bajo protocolos globales para exportar a Europa, Asia y Norteamérica con total confianza.</p>
+			<div class="mt-8 space-y-6">
+				{points.map(([icon, title, text]) => (
+					<div class="flex gap-4">
+						<div class="grid h-10 w-10 shrink-0 place-items-center rounded bg-construction-gold text-deep-navy">
+							<span class="material-symbols-outlined">{icon}</span>
+						</div>
+						<div>
+							<h3 class="text-sm font-bold uppercase leading-4 text-deep-navy">{title}</h3>
+							<p class="mt-1 text-sm leading-5 text-slate-gray">{text}</p>
+						</div>
+					</div>
+				))}
+			</div>
+		</div>
+		<img
+			class="rounded-lg shadow-xl"
+			src="https://lh3.googleusercontent.com/aida-public/AB6AXuCubLfr1fY0aadnBNTJIpLB2zdeOp0K5PFlr5ncIs1T92dNP7ju3Cj3U0_XWaDZFSgF_ExokSYcZ7588y-wXOHsxF2ACarSQcbHAckFedRbILxsOW2zRUau2acCo-kxbVvRuUlkitoUTLfL1xnZ5bo9DDQkyyXomRENygoHjrkQK8Zw5r_Uy95DBhL2QC8WyVY460EGtGoCoKxjPCtZ3KGvqXFogahClgl2PfoKr-WBLR5EgNAX1YzaG5vaSoGKR8tL3msXipbGugiw"
+			alt="Control de calidad industrial"
+		/>
+	</div>
+</section>

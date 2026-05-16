@@ -1,0 +1,34 @@
+---
+const gallery = [
+	["md:col-span-8 h-[500px]", "Sede Central Lambayeque", "Planta de procesamiento estratégico.", "https://lh3.googleusercontent.com/aida/ADBb0uh6ZC4j7gfGWJuAFs7Z6qhaON4bPpbuPscnToRyyX1mLze43EDO5z1dlJMHWI7M9gBy4Hc66V-IZ0MmiknOAmJScnRiDgn9b1D0xtZg_EJW_3xZb2tb8gF3bhQAjKt5OjMdVrTOf8ARwBxVcYYRkE6j7ZR_g-jyNzZwPRcXgdTNuKB-UG0Mn0vJcVp_bOxkclEBXBJD0XAGSQfp1rmLEvjorXysQIqi6em5v8T0DSmyB7fMXROIZg-3gLg"],
+	["md:col-span-4 h-[500px]", "Materia Prima", "Selección rigurosa de cítricos locales.", "https://lh3.googleusercontent.com/aida/ADBb0uh3FJW0FiPOmOyNLDVkL9knHBP9OQrF6gJjYCUDTpQkS6mEzZ9pbfAktndqRRODeHkv6Ip0YiM2H0glwDdH8Y-1kLJyvQ7r1EEnjM7qyBAFxYX0bQMgDFcjk_JObojW3QiKtXL5J6klMtEg-oVNHn9UFwl5TX5whARz3BTqb3zzvSg_gGz03Iw3vmuP48y4ndc31hFa3i_ZC7wOAX7iDN0SUR2dcpK9NlFwBk5BXz1jd9AFUh94776Ds525"],
+	["md:col-span-4 h-[300px]", "Extracción en Frío", "Precisión industrial para cada lote.", "https://lh3.googleusercontent.com/aida-public/AB6AXuD70u6X_3jao0EKaRgi_t-cO6otia9cGMgfMp8U_0Fuy4G5Ot34Z94SJEHVjndXCBJx2sMb6c5Y4zOfxsmfBv3E7YHK3sLqepRATmIpt0glydI1ZUIPgPm7kpJTGmBGoW66726KG6QT5DNmir_HOG2Q8pftQgk18o6Reb1f-abf258wvuie5D4_P4iH4Q0V-jFgR2NHAIbd29yWZYN9xc2HgTTufEqlfvCIGgcwf5-V8rKjjoB689HKqQJBtIXI4FvdO9XXW40kk8Pn"],
+	["md:col-span-4 h-[300px]", "Almacenamiento Tecnificado", "Orden y trazabilidad para exportación.", "https://lh3.googleusercontent.com/aida-public/AB6AXuCyWR577XMeMSVQA12w0sNvqZMo1gjl4iPrb3mFUcOkqGI_V5LIdNqdLV_-N3MPTndfk1iVS7E09_cVjj-0fS2fm1kch1GuJ8LSRtcX93a-Bk1HkzpuBBw08utXEQMCsypflv0xdIMRwL45y5_4kScJFAPjftIxYoY6O6AwyLYiW5b080Lual-t0__ZKRpRAesUIFvXYOPY9mjiN09va3v7RRv6TeeGqu9JMpgENVujvKbR9O0uVmSmfKVlwPuJkv1St5qG25xQFEm6"],
+	["md:col-span-4 h-[300px]", "Sistemas de Control", "Monitoreo técnico de alto nivel.", "https://lh3.googleusercontent.com/aida-public/AB6AXuC9HLG5sainYydxwgDzA4Nd0KiutIfaQG7qjf7eE6UaVHnQR1mgzplndADzE_v6RHgOj7D9NSfGZgyjMAWojjo_eLdR1an_u3jkm1_RSqFYK2XjgCa-TVxHK28SYCqo7Eh_oV5JXEBoli3qPENfchcU13hKw53OrB8yPZizqtkBeIVEhVzu2rzgetSClpOVZ94ufd4Xtpmv1-eL_3G4xVmNlbuJkVDxkXV01r3RPdxNdrRFz6wV_vMmrk2KKFWWJdzV2GMXy3erj6V0"],
+];
+---
+
+<section class="container-page py-section-gap-lg">
+	<div class="mb-section-gap-md flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+		<div class="max-w-xl">
+			<h2 class="section-title">Tecnología y Calidad</h2>
+			<p class="body-copy mt-4">Un ecosistema productivo donde tradición y precisión industrial garantizan derivados cítricos consistentes.</p>
+		</div>
+		<div class="flex flex-wrap gap-2">
+			<span class="rounded-full bg-surface-container px-4 py-2 text-xs font-bold uppercase text-deep-navy">Planta Industrial</span>
+			<span class="rounded-full bg-surface-container px-4 py-2 text-xs font-bold uppercase text-deep-navy">Control de Calidad</span>
+			<span class="rounded-full bg-surface-container px-4 py-2 text-xs font-bold uppercase text-deep-navy">Exportación</span>
+		</div>
+	</div>
+	<div class="grid gap-gutter md:grid-cols-12">
+		{gallery.map(([span, title, text, image]) => (
+			<article class:list={["group relative overflow-hidden rounded-xl shadow-lg", span]}>
+				<img class="h-full w-full object-cover transition duration-500 group-hover:scale-105" src={image} alt={title} />
+				<div class="absolute inset-0 flex flex-col justify-end bg-gradient-to-t from-deep-navy/80 to-transparent p-6">
+					<h3 class="text-2xl font-bold text-surface-bright">{title}</h3>
+					<p class="mt-1 text-sm leading-5 text-surface-container-high">{text}</p>
+				</div>
+			</article>
+		))}
+	</div>
+</section>

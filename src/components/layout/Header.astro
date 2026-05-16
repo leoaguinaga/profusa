@@ -1,0 +1,41 @@
+---
+interface Props {
+	activePath?: string;
+}
+
+const { activePath = "/" } = Astro.props;
+const links = [
+	{ href: "/", label: "Nosotros" },
+	{ href: "/productos", label: "Productos" },
+	{ href: "/galeria", label: "Galería" },
+	{ href: "/contacto", label: "Contacto" },
+];
+---
+
+<header class="sticky top-0 z-50 border-b border-outline-variant bg-surface/95 shadow-sm backdrop-blur">
+	<div class="container-page flex h-20 items-center justify-between gap-5">
+		<a href="/" class="font-headline text-2xl font-extrabold text-deep-navy tracking-none">PROFRUSA</a>
+		<nav class="hidden items-center gap-8 md:flex" aria-label="Navegación principal">
+			{
+				links.map((link) => {
+					const active = activePath === link.href;
+					return (
+						<a
+							href={link.href}
+							class:list={[
+								"text-sm font-bold leading-4 transition-colors hover:text-construction-gold",
+								active
+									? "border-b-2 border-construction-gold pb-1 text-deep-navy"
+									: "text-slate-gray",
+							]}
+							aria-current={active ? "page" : undefined}
+						>
+							{link.label}
+						</a>
+					);
+				})
+			}
+		</nav>
+		<a href="/contacto" class="btn-primary hidden sm:inline-flex">Solicitar cotización</a>
+	</div>
+</header>

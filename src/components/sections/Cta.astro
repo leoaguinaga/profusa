@@ -1,0 +1,23 @@
+---
+interface Props {
+	title?: string;
+	text?: string;
+	cta?: string;
+	href?: string;
+}
+
+const {
+	title = "¿Busca un socio estratégico en derivados cítricos?",
+	text = "Nuestro equipo técnico está listo para asesorarlo sobre las mejores especificaciones para sus necesidades industriales.",
+	cta = "Solicitar cotización profesional",
+	href = "/contacto",
+} = Astro.props;
+---
+
+<section class="bg-deep-navy py-20">
+	<div class="container-page text-center">
+		<h2 class="mx-auto max-w-3xl text-3xl font-extrabold leading-10 text-surface-bright">{title}</h2>
+		<p class="mx-auto mt-5 max-w-2xl text-lg leading-7 text-outline-variant">{text}</p>
+		<a href={href} class="btn-primary mt-9">{cta}</a>
+	</div>
+</section>

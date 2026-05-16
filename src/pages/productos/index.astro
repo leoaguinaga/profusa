@@ -1,0 +1,37 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import Cta from "../../components/sections/Cta.astro";
+import ProductDetail from "../../components/sections/products/ProductDetail.astro";
+import ProductHero from "../../components/sections/products/ProductHero.astro";
+import ProductStats from "../../components/sections/products/ProductStats.astro";
+
+const aceiteFeatures = [
+	{ icon: "restaurant", title: "Aromatizante", text: "Ideal para bebidas, confitería y aplicaciones alimenticias." },
+	{ icon: "sanitizer", title: "Perfumería", text: "Base premium para fragancias y cosmética fina." },
+];
+const cascaraFeatures = [
+	{ icon: "biotech", title: "Industria de Pectinas", text: "Alto rendimiento en extracción de pectina cítrica." },
+	{ icon: "pets", title: "Alimentación Animal", text: "Componente nutritivo para pet food y ganadería." },
+];
+---
+
+<Layout activePath="/productos" title="Productos | PROFRUSA">
+	<ProductHero />
+	<ProductDetail
+		title="Aceite Esencial Destilado de Limón"
+		description="Obtenido mediante un riguroso proceso de destilación, garantiza pureza excepcional y un perfil aromático intenso del limón de Lambayeque."
+		image="https://lh3.googleusercontent.com/aida/ADBb0ugZlbUWkcH2NwFMEaXYbzWYs6f_KOeazqrbgb6q76atiOC8gi9nU9hu0o_jBngDhm4b2dvAyGfn9a_AnhMq-6N0hMTfnXVRV-JycJh5ZxZ2X8QvJ18-Su6ubzi3OqOC1WH5bQxUO1NgjNa1bcx1yB5rQmC7ctOg8ViZk6B13Ek9R_J3yk0mzDvY0VbowkJwoj30XqFeipeTThL2MxAmBOkF2ms1FrLK3S9p1jSDJWWGlROySYqWJke1ymA"
+		features={aceiteFeatures}
+		cta="Ver especificaciones técnicas"
+	/>
+	<ProductDetail
+		reversed
+		title="Cáscara Deshidratada de Limón"
+		description="Procesada bajo estándares internacionales, destaca por su alto contenido de pectina y por su utilidad en cadenas industriales de alto volumen."
+		image="https://lh3.googleusercontent.com/aida/ADBb0uivthnxGS-883wli2aNPOalqLch52cVWglQsrP98FTl4iiQPg2it4V-TdDx_XQ0105Etftt8VvQf4PepWbQkPS3HMWJQK5if-dZToX_LbH1pWyTYeIHrqljHkmI5S4lPDs0XMYZr6b6Xr02eZOH-RmC_bh3m8SYqbxxkXX58nnLHzvgvC0JVvGMhnSeK6mvgEytfXrmMG7QqUONPeBSo7tWcf5XwCD0HMxh-s2qSnZR4NrkIKRyAcVVh5o"
+		features={cascaraFeatures}
+		cta="Descargar ficha PDF"
+	/>
+	<ProductStats />
+	<Cta />
+</Layout>

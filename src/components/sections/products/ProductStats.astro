@@ -1,0 +1,19 @@
+---
+const stats = [
+	["verified", "Calidad de Exportación", "Certificaciones internacionales que avalan cada lote."],
+	["location_on", "Origen Lambayeque", "Control directo desde Olmos y Chiclayo."],
+	["precision_manufacturing", "I+D Constante", "Innovación para maximizar el aprovechamiento del fruto."],
+];
+---
+
+<section class="container-page py-section-gap-md">
+	<div class="grid gap-10 rounded-lg bg-deep-navy p-8 text-center text-surface-bright md:grid-cols-3 md:p-12">
+		{stats.map(([icon, title, text]) => (
+			<div>
+				<span class="material-symbols-outlined text-4xl text-construction-gold">{icon}</span>
+				<h3 class="mt-3 text-2xl font-bold">{title}</h3>
+				<p class="mt-2 text-sm leading-5 text-outline-variant">{text}</p>
+			</div>
+		))}
+	</div>
+</section>

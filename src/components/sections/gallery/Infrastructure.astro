@@ -1,0 +1,24 @@
+<section class="bg-surface-container py-section-gap-lg">
+	<div class="container-page grid items-center gap-12 md:grid-cols-2">
+		<img class="h-[450px] w-full rounded-xl object-cover shadow-2xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCY5k45lVZ-cOCfMmnyJCxOm9US-ygaInyLvTUXer8bWeOAmQFKuTr5siAyHQ8-7zgmQAb8R_NZCOum5WU_n9bUb10uHtY5oKPPpufwrz772ZFAwE6tJdmpZfLI8q2hL-65uT1U4F_ddW5afIskK-hx0ok3rLyEjaDxuPmCFcTm5dgYKNOG2h56_aiwkfLIpR6dC01silYj8O5Q9qxO1-JZxTH3oJnwFfmpQYZCXn4jPLx7AcJwr1YBIgDUvZYZtxdQMZthjp7_-9v1" alt="Planta deshidratadora" />
+		<div>
+			<span class="mb-2 block text-sm font-bold uppercase tracking-widest text-construction-gold">Infraestructura clave</span>
+			<h2 class="section-title">Nuestra Planta Deshidratadora</h2>
+			<div class="mt-8 space-y-6">
+				{[
+					["precision_manufacturing", "Capacidad Escalable", "Sistemas de secado de flujo continuo para producción homogénea."],
+					["energy_savings_leaf", "Eficiencia Energética", "Tecnología de recuperación de calor para optimizar consumo."],
+					["verified", "Inocuidad Alimentaria", "Ambientes controlados bajo altos estándares internacionales."],
+				].map(([icon, title, text]) => (
+					<div class="flex gap-4">
+						<div class="grid h-12 w-12 shrink-0 place-items-center rounded-lg bg-deep-navy text-surface-bright"><span class="material-symbols-outlined">{icon}</span></div>
+						<div>
+							<h3 class="text-xl font-bold text-deep-navy">{title}</h3>
+							<p class="mt-1 text-sm leading-5 text-slate-gray">{text}</p>
+						</div>
+					</div>
+				))}
+			</div>
+		</div>
+	</div>
+</section>

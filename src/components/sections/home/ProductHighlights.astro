@@ -1,0 +1,47 @@
+---
+const products = [
+	{
+		tag: "Máxima pureza",
+		title: "Aceite Esencial",
+		text: "Extracción en frío que preserva propiedades aromáticas y químicas del limón Sutil.",
+		image: "https://lh3.googleusercontent.com/aida-public/AB6AXuD_HRpGQz1-oFNr2AiiO_AFLMsFzpYqmBk_iEGoF0SrzVwVCz1qUSbi6kqjkDK7SRz0c5c45XYb8a-khHjr-BoFYaan-CjYJDmWAVRsg8h7mn_3xnhNFNiVxOn8OY_W7qUTfCiAsRcmF89o1eYeNDFOUl3zKwzuqagOcE8jjewqy93lNkCh7l-xOUowjtWy6ZGSpZJxX5vMhvhu2hZio9QiikMWdEa4n7UAipfqveUaqq76Deqsgci05sMhjo4v_sYYLiMgPRz5JXFE",
+		cta: "Ver especificaciones",
+	},
+	{
+		tag: "Exportación",
+		title: "Cáscara Deshidratada",
+		text: "Materia prima para pectinas, procesada con rigurosos controles de humedad y molienda.",
+		image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDRBKyi6nJYpFQw5qFA8hn9apWUM2pmjRdLDoMsdrENIguEcI1RBA1hy-Ak0gHd0HnDeJsgZDTQweVs4KXWQN22ijWxrWeZ_YHVEMPiuJlfqWD9nneBqUlVROl4H5J8ukrYgFV5nyzXffmkIdm30usbBhdSXAIarBlJA7WShrIGwCzu_Ppccfp2MxCzMVomYUnwtSUl_YWVlEwiFBuMP_JFIjCFW174c0_YTJ6SG3hdKMwBpl0PzZxe-xhBgXoNwjqwOcH-qFCcFpXp",
+		cta: "Solicitar muestras",
+	},
+	{
+		tag: "NFC y concentrado",
+		title: "Jugo de Limón",
+		text: "Zumo natural, clarificado o turbio, para industria de bebidas y conservas alimenticias.",
+		image: "https://lh3.googleusercontent.com/aida-public/AB6AXuArAa8YrCj9r3umRZMPR2bPPjI8w5uFWAvPs3OKb_sF01FFur76EcmSZPSpaQs9yOrmZwqncWG2OFQJ3B_1uUKpDjaZyoUHIa9zD869yc7h6p6Ug8QaVOtddNHu17p6Y_RysAkEDuvElugK9cjMTG9XmW4U-0M8NcyGnOuqownnRhxVrZpITyt7d8KbVfd09BCBbS_OQ_fTUsbaqf4DNPUwjdzvgHjihdztjaRyULk8VqtmB3dhPWbfqkZ08ZyN-EsfWdonabyKBh33",
+		cta: "Catálogo técnico",
+	},
+];
+---
+
+<section class="bg-surface-container py-section-gap-lg">
+	<div class="container-page">
+		<div class="mx-auto mb-12 max-w-2xl text-center">
+			<h2 class="section-title">Derivados de Excelencia</h2>
+			<p class="body-copy mt-4">Procesamos limones seleccionados para obtener subproductos de grado industrial y alimenticio.</p>
+		</div>
+		<div class="grid gap-gutter md:grid-cols-3">
+			{products.map((product) => (
+				<article class="bento-card overflow-hidden rounded-lg border border-outline-variant bg-surface shadow-sm">
+					<img class="h-64 w-full object-cover" src={product.image} alt={product.title} />
+					<div class="p-8">
+						<span class="mb-4 inline-block bg-surface-container-high px-2 py-1 text-xs font-bold uppercase text-deep-navy">{product.tag}</span>
+						<h3 class="text-2xl font-bold text-deep-navy">{product.title}</h3>
+						<p class="mt-3 min-h-20 text-sm leading-5 text-slate-gray">{product.text}</p>
+						<a href="/productos" class="mt-6 inline-flex w-full justify-center rounded border border-deep-navy py-3 text-sm font-bold uppercase text-deep-navy transition hover:bg-deep-navy hover:text-surface-bright">{product.cta}</a>
+					</div>
+				</article>
+			))}
+		</div>
+	</div>
+</section>
